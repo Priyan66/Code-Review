@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", ui-sans-serif, system-ui;
+  background: #030712;
+}
+
+pre, code, .mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@keyframes slidein {
+  from { transform: translateY(-8px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.animate-slidein { animation: slidein 220ms ease-out; }
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.pulse-dot { animation: pulseDot 1.1s ease-in-out infinite; }
+
+.markdown h1, .markdown h2, .markdown h3 { font-weight: 700; margin-top: 1rem; margin-bottom: 0.5rem; }
+.markdown h2 { font-size: 1.25rem; }
+.markdown h3 { font-size: 1.05rem; color: #e5e7eb; }
+.markdown p { margin: 0.5rem 0; color: #d1d5db; }
+.markdown code { background: #111827; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+.markdown pre { background: #0b1020; padding: 0.75rem; border-radius: 6px; overflow-x: auto; }
+.markdown table { width: 100%; border-collapse: collapse; margin: 0.5rem 0; }
+.markdown th, .markdown td { border: 1px solid #1f2937; padding: 6px 8px; font-size: 0.85rem; }
+.markdown th { background: #111827; }
+.markdown a { color: #60a5fa; text-decoration: underline; }
+.markdown blockquote { border-left: 3px solid #374151; padding-left: 0.75rem; color: #9ca3af; }
